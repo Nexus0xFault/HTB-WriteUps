@@ -6,7 +6,7 @@
 **Platform:** Hack The Box  
 **Machine:** Enigma  
 **Operating System:** Linux  
-**Difficulty:** Easy 
+**Difficulty:** Easy  
 **Target IP:** `10.129.163.9`
 
 ### Overview
