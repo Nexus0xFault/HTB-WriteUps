@@ -173,8 +173,8 @@ During testing, the RDP session became unresponsive and required a machine reboo
 
 It was noticed that disabling all scanners (via the Power On buttons) and then clicking **Scan passport** on the remote session caused the application to throw an error:
 
-![Scanner Error 1](images/off-scanner.png)
-![Scanner Error 2](images/scanner-error-2.png)
+![Scanner Power On](images/off-scanner.png)
+![Scanner Error](images/scanner-error.png)
 
 Clicking the link in the error message opened Microsoft Edge:
 
